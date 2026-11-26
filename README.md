@@ -1,15 +1,17 @@
 # AI-Swimming-Coach 🏊
-An AI system that analyzes swimming technique using computer vision to generate personalized coaching feedback.
+An AI system that analyzes swimming technique using computer vision to generate personalized coaching feedback(Freesytle version).
 
 ## Demo
 
-Watch the skeletal tracking system in action:
+Watch the skeletal tracking system:
 
 https://www.loom.com/share/acb502c9f455495eb6fa97f4ecbdd095
 
 **Built with:** MediaPipe · OpenCV · Google Gemini AI · Python · Streamlit
 
 **Status:** Phase 2 — The Biomechanics Brain
+
+**Current Status:** Paused because of SAT prep
 
 **Current task:** Researching elite swimming biomechanics (step 2.1)
 
