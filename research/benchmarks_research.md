@@ -37,11 +37,10 @@ Kicks per stroke cycle (one cycle = right + left arm). Count both legs together.
 | Sortwell (2011) | 10 boys, age 13-15 | 100m free, 55-75 m segment | 2-beat: _ swimmers, 4-beat: _ swimmers, 6-beat: _ swimmers |
 | Yang et al. (2024) | ___ national-level para swimmers (S10 and S12), adults | 50m sprint at 100m pace | 6-beat: _ of _ swimmers |
 
-- (What the two sources agree on.)
+- (The two sources agree on 6 beat kicks is commonly used for Sprint.)
 - (How they differ: the swimmers, the pace and how kick pattern was measured.)
-- (Caveats: Sortwell n = 10 with an inconsistent paper; Yang are para swimmers and kick pattern wasn't what they studied.)
-- (A short sentence on what AquaCoach should do with this, for example: record counts, don't average them.)
-
+- (Caveats: Sortwell n = 10 with an inconsistent paper; Yang are para swimmers and kick pattern wasn't what they studied. Yang also has small sample size.)
+- To solve these, AquaCoach will record kick counts as 2, 4, or 6 instead of average. AquaCoach will not specify any "musts" because there are no perfect ways to swim, only ones that best suites you. AquaCoach will have a confidence measure for each response showing how confident the AI is on the tips.
 ## Sources
 - Altan, B. K., Ercin, C. B., Bingul, B. M., Kesepara, F. (2022). *The kinematic analysis of 3 repeated 200 meters freestyle swimming performances of swimmers aged 13-15 years.* International Journal of Curriculum and Instruction. https://files.eric.ed.gov/fulltext/EJ1331738.pdf
 - McCabe, C. (2008). *Effects of 50m and 400m Race Paces on Three-Dimensional Kinematics and Linear Kinetics of Sprint and Distance Front Crawl Swimmers.* PhD thesis, University of Edinburgh. https://era.ed.ac.uk/items/e13d92a5-b137-4801-9048-5d62e044c750
