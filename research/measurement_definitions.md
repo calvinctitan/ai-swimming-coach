@@ -38,3 +38,6 @@ This page will define all the metrics involved in this project. It is important 
 
 ## Body roll
 Not defined yet.
+
+## Idea: 
+-Ideally I would like to program a detector that uses mediapipe to track the coordinates of the body parts. When a body part triggers a specific requirement like the hand enters the water at coordinate (0,0), the detector will record it and use it for data analysis.This is more accurate than the human eye.
